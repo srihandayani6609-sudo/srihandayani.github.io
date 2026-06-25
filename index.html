@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Profil Pribadi</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#667eea,#764ba2);
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:30px;
+}
+
+.container{
+    width:100%;
+    max-width:1000px;
+    background:rgba(255,255,255,0.12);
+    backdrop-filter:blur(20px);
+    border:1px solid rgba(255,255,255,0.2);
+    border-radius:30px;
+    overflow:hidden;
+    color:white;
+    box-shadow:0 20px 50px rgba(0,0,0,0.2);
+}
+
+.hero{
+    text-align:center;
+    padding:50px 30px;
+}
+
+.hero img{
+    width:160px;
+    height:160px;
+    border-radius:50%;
+    object-fit:cover;
+    border:5px solid rgba(255,255,255,0.3);
+}
+
+.hero h1{
+    margin-top:20px;
+    font-size:2.5rem;
+}
+
+.hero p{
+    opacity:.9;
+    margin-top:10px;
+}
+
+.socials{
+    margin-top:25px;
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    flex-wrap:wrap;
+}
+
+.socials a{
+    text-decoration:none;
+    color:white;
+    background:rgba(255,255,255,0.15);
+    padding:10px 20px;
+    border-radius:50px;
+    transition:.3s;
+}
+
+.socials a:hover{
+    background:white;
+    color:#764ba2;
+}
+
+.content{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:20px;
+    padding:0 30px 40px;
+}
+
+.card{
+    background:rgba(255,255,255,0.1);
+    padding:25px;
+    border-radius:20px;
+}
+
+.card h2{
+    margin-bottom:15px;
+    font-size:1.2rem;
+}
+
+.card ul{
+    list-style:none;
+}
+
+.card li{
+    margin-bottom:10px;
+}
+
+.highlight{
+    color:#ffd166;
+    font-weight:600;
+}
+
+.footer{
+    text-align:center;
+    padding:20px;
+    border-top:1px solid rgba(255,255,255,0.1);
+    font-size:14px;
+    opacity:.8;
+}
+
+@media(max-width:768px){
+    .content{
+        grid-template-columns:1fr;
+    }
+
+    .hero h1{
+        font-size:2rem;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="hero">
+        <img src="https://via.placeholder.com/300" alt="Foto Profil">
+
+        <h1>Sri Handayani</h1>
+
+        <p>
+            ASN • Penata Kelola Sistem dan Teknologi Informasi •
+            Pecinta Kopi & Bisnis Kuliner
+        </p>
+
+        <div class="socials">
+            <a href="#">Instagram</a>
+            <a href="#">LinkedIn</a>
+            <a href="#">TikTok</a>
+            <a href="#">WhatsApp</a>
+        </div>
+    </div>
+
+    <div class="content">
+
+        <div class="card">
+            <h2>👋 Tentang Saya</h2>
+            <p>
+                Saya adalah seorang profesional di bidang teknologi
+                informasi yang memiliki minat pada pengembangan sistem,
+                digitalisasi proses bisnis, serta usaha kuliner rumahan.
+                Saat ini saya juga mengembangkan brand makanan dan minuman
+                homemade.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>📌 Informasi Pribadi</h2>
+            <ul>
+                <li><span class="highlight">Nama:</span> Sri Handayani</li>
+                <li><span class="highlight">Profesi:</span> ASN</li>
+                <li><span class="highlight">Bidang:</span> Teknologi Informasi</li>
+                <li><span class="highlight">Lokasi:</span> Tangerang Selatan</li>
+                <li><span class="highlight">Email:</span> emailanda@example.com</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>💼 Keahlian</h2>
+            <ul>
+                <li>✔ Pengelolaan Sistem Informasi</li>
+                <li>✔ Digitalisasi Proses Bisnis</li>
+                <li>✔ Website & Teknologi</li>
+                <li>✔ Analisis Data</li>
+                <li>✔ Pengembangan UMKM</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>🚀 Proyek & Minat</h2>
+            <ul>
+                <li>☕ Kopi Susu Gula Aren</li>
+                <li>🍫 Minuman Cokelat Premium</li>
+                <li>🍵 Matcha Series</li>
+                <li>🥟 Tahu Bakso Homemade</li>
+                <li>💻 Teknologi Informasi Pemerintahan</li>
+            </ul>
+        </div>
+
+    </div>
+
+    <div class="footer">
+        © 2026 Sri Handayani • Personal Profile Website
+    </div>
+
+</div>
+
+</body>
+</html>
